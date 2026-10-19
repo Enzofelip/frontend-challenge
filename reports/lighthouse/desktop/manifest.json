@@ -1,0 +1,74 @@
+[
+  {
+    "url": "http://localhost:4173/",
+    "isRepresentativeRun": false,
+    "htmlPath": "/Users/iasmim/projects/frontend-challenge/reports/lighthouse/desktop/-2026_10_15_00_33_54.report.html",
+    "jsonPath": "/Users/iasmim/projects/frontend-challenge/reports/lighthouse/desktop/-2026_10_15_00_33_54.report.json",
+    "summary": {
+      "performance": 1,
+      "accessibility": 0.97,
+      "best-practices": 0.96,
+      "seo": 0.92
+    }
+  },
+  {
+    "url": "http://localhost:4173/",
+    "isRepresentativeRun": false,
+    "htmlPath": "/Users/iasmim/projects/frontend-challenge/reports/lighthouse/desktop/-2026_10_15_00_34_05.report.html",
+    "jsonPath": "/Users/iasmim/projects/frontend-challenge/reports/lighthouse/desktop/-2026_10_15_00_34_05.report.json",
+    "summary": {
+      "performance": 1,
+      "accessibility": 0.97,
+      "best-practices": 0.96,
+      "seo": 0.92
+    }
+  },
+  {
+    "url": "http://localhost:4173/nfts/nft-001",
+    "isRepresentativeRun": false,
+    "htmlPath": "/Users/iasmim/projects/frontend-challenge/reports/lighthouse/desktop/nfts_nft_001-2026_10_15_00_34_16.report.html",
+    "jsonPath": "/Users/iasmim/projects/frontend-challenge/reports/lighthouse/desktop/nfts_nft_001-2026_10_15_00_34_16.report.json",
+    "summary": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 0.96,
+      "seo": 0.92
+    }
+  },
+  {
+    "url": "http://localhost:4173/nfts/nft-001",
+    "isRepresentativeRun": false,
+    "htmlPath": "/Users/iasmim/projects/frontend-challenge/reports/lighthouse/desktop/nfts_nft_001-2026_10_15_00_34_26.report.html",
+    "jsonPath": "/Users/iasmim/projects/frontend-challenge/reports/lighthouse/desktop/nfts_nft_001-2026_10_15_00_34_26.report.json",
+    "summary": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 0.96,
+      "seo": 0.92
+    }
+  },
+  {
+    "url": "http://localhost:4173/",
+    "isRepresentativeRun": true,
+    "htmlPath": "/Users/iasmim/projects/frontend-challenge/reports/lighthouse/desktop/-2026_10_15_00_33_43.report.html",
+    "jsonPath": "/Users/iasmim/projects/frontend-challenge/reports/lighthouse/desktop/-2026_10_15_00_33_43.report.json",
+    "summary": {
+      "performance": 1,
+      "accessibility": 0.97,
+      "best-practices": 0.96,
+      "seo": 0.92
+    }
+  },
+  {
+    "url": "http://localhost:4173/nfts/nft-001",
+    "isRepresentativeRun": true,
+    "htmlPath": "/Users/iasmim/projects/frontend-challenge/reports/lighthouse/desktop/nfts_nft_001-2026_10_15_00_34_36.report.html",
+    "jsonPath": "/Users/iasmim/projects/frontend-challenge/reports/lighthouse/desktop/nfts_nft_001-2026_10_15_00_34_36.report.json",
+    "summary": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 0.96,
+      "seo": 0.92
+    }
+  }
+]

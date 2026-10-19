@@ -1,0 +1,11 @@
+pnpm-lock.yaml
+public/mockServiceWorker.js
+src/routeTree.gen.ts
+reports
+playwright-report
+test-results
+e2e/visual/__screenshots__
+.agents
+.claude
+.windsurf
+docs/CHALLENGE.md

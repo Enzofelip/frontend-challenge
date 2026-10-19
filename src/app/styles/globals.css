@@ -1,0 +1,116 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+/* Self-hosted fonts (no third-party font requests at runtime). */
+@import '@fontsource-variable/work-sans/wght.css';
+@import '@fontsource/space-mono/latin-400.css';
+@import '@fontsource/space-mono/latin-700.css';
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Design tokens.
+ * PLACEHOLDER palette/typography until the Figma tokens are extracted
+ * (see ARCHITECTURE.md → "Desvios do Figma"). Components only consume the
+ * semantic tokens below, so swapping values here restyles the whole app.
+ */
+:root {
+  --radius: 1.25rem;
+
+  --background: #2b2b2b;
+  --foreground: #ffffff;
+  --card: #3b3b3b;
+  --card-foreground: #ffffff;
+  --popover: #3b3b3b;
+  --popover-foreground: #ffffff;
+  --primary: #a259ff;
+  --primary-foreground: #ffffff;
+  --secondary: #3b3b3b;
+  --secondary-foreground: #ffffff;
+  --muted: #3b3b3b;
+  --muted-foreground: #cccccc;
+  --accent: #a259ff;
+  --accent-foreground: #ffffff;
+  --destructive: #ff6b6b;
+  --destructive-foreground: #1a1a1a;
+  --success: #4ade80;
+  --border: #858584;
+  --input: #858584;
+  --ring: #c9a4ff;
+
+  --skeleton-base: #3b3b3b;
+  --skeleton-highlight: #4a4a4a;
+}
+
+@theme inline {
+  --font-sans: 'Work Sans Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, monospace;
+
+  --radius-sm: calc(var(--radius) - 0.75rem);
+  --radius-md: calc(var(--radius) - 0.5rem);
+  --radius-lg: calc(var(--radius) - 0.25rem);
+  --radius-xl: var(--radius);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-skeleton-base: var(--skeleton-base);
+  --color-skeleton-highlight: var(--skeleton-highlight);
+
+  --animate-shimmer: shimmer 1.6s linear infinite;
+
+  @keyframes shimmer {
+    from {
+      background-position: 200% 0;
+    }
+    to {
+      background-position: -200% 0;
+    }
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/60;
+  }
+
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-ring;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
