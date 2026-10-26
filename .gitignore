@@ -19,3 +19,6 @@ playwright/.cache
 .vscode/*
 !.vscode/extensions.json
 .idea
+
+# ai tooling
+CLAUDE.local.md
