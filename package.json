@@ -22,7 +22,15 @@
     "test:visual": "playwright test --project=visual-desktop --project=visual-mobile",
     "test:visual:update": "playwright test --project=visual-desktop --project=visual-mobile --update-snapshots",
     "audit:lighthouse": "node lighthouse/run.mjs",
-    "mocks:init": "msw init public --save"
+    "mocks:init": "msw init public --save",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "*.{ts,tsx,js,jsx,mjs,cjs}": [
+      "prettier --check",
+      "eslint --no-warn-ignored"
+    ],
+    "*.{json,css,md}": "prettier --check"
   },
   "dependencies": {
     "@fontsource-variable/work-sans": "^5.3.0",
@@ -62,6 +70,8 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.7",
     "globals": "^17.13.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.6.0",
     "prettier": "^3.9.10",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "tailwindcss": "^4.3.3",

@@ -5,11 +5,13 @@ Marketplace de NFTs (React + TypeScript) com backend simulado em `src/mock-serve
 `AGENTS.md` traz as regras rígidas (imports entre contextos, mocks, `EthAmount`). Este arquivo define o fluxo de trabalho.
 
 ## Stack
+
 - React 19, TypeScript, Vite, TanStack Router/Query, Tailwind + shadcn/ui, Zod
 - Vitest (unit), Playwright (E2E), MSW 2 + Socket.IO (mock-server)
 - pnpm 10, Node 24 (`.nvmrc`)
 
 ## Comandos
+
 - Instalar: `pnpm install`
 - Dev: `pnpm dev`
 - Typecheck: `pnpm typecheck`
@@ -19,6 +21,7 @@ Marketplace de NFTs (React + TypeScript) com backend simulado em `src/mock-serve
 - Build: `pnpm build`
 
 ## Fluxo de trabalho (obrigatório)
+
 1. Ler `AGENTS.md` e os docs relevantes antes de mexer em código: `docs/GUIDELINES.md`, `docs/DOMINIOS.md`, `docs/ARQUITETURA.md`, `ARCHITECTURE.md` e os ADRs em `docs/adr/`.
 2. Tarefa não trivial: apresentar um plano e esperar aprovação (`/plan`).
 3. Escrever o teste primeiro (TDD) quando houver regra de negócio.
@@ -26,10 +29,12 @@ Marketplace de NFTs (React + TypeScript) com backend simulado em `src/mock-serve
 5. Antes de finalizar: `pnpm typecheck && pnpm lint && pnpm test:unit && pnpm test:e2e`. Não declarar "pronto" sem rodar.
 
 ## Arquitetura e domínio
+
 - Usar os termos de `docs/DOMINIOS.md` (linguagem ubíqua). Nunca inventar nomes de domínio.
 - Decisões de arquitetura ficam em `docs/adr/` (template em `0000-template.md`). Não desfazer uma decisão sem um novo ADR.
 
 ## Regras
+
 - NÃO instalar dependência nova sem justificar e pedir aprovação (verificar se o pacote existe).
 - NÃO ler, imprimir ou commitar segredos (`.env*`).
 - NÃO alterar testes só para fazê-los passar.
@@ -37,6 +42,7 @@ Marketplace de NFTs (React + TypeScript) com backend simulado em `src/mock-serve
 - Se algo estiver ambíguo, perguntar em vez de assumir.
 
 ## Convenções
+
 - Respostas e docs em português (pt-BR); código, identificadores e commits em inglês.
 - Commits: Conventional Commits (`feat:`, `fix:`, `docs:`, `refactor:`, `test:`).
 - Formatação: Prettier (`pnpm format`).

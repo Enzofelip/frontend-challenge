@@ -50,11 +50,11 @@ if (lines.length > 1 && lines[1].trim() !== '')
   errors.push('body must be separated from the header by a blank line')
 
 if (errors.length > 0) {
-  console.error(`✖ Invalid commit message: "${header}"\n`)
+  console.error(`✖ Invalid commit message:  "${header}"\n`)
   for (const error of errors) console.error(`  - ${error}`)
   console.error(`\n  Allowed types: ${TYPES.join(', ')}`)
   console.error(
-    '  Examples: "feat(checkout): add bid confirmation", "fix!: drop legacy wallet API"',
+    '  Examples: "feat(checkout): Add bid confirmation", "fix!: drop legacy wallet API"',
   )
   process.exit(1)
 }

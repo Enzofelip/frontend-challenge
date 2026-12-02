@@ -1,4 +1,4 @@
-# AGENTS.md
+# AGENTS.md - Contexto persistente
 
 NFT Marketplace (React + TypeScript). Bounded contexts in `src/modules/*`, a simulated backend in `src/mock-server` (MSW REST + Socket.IO), and E2E tests in `e2e/`.
 

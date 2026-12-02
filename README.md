@@ -44,6 +44,15 @@ Nenhum serviço externo é necessário: o backend inteiro roda no browser via MS
 | `pnpm audit:lighthouse`                        | Lighthouse mobile + desktop, 3 execuções por página, medianas em `reports/lighthouse/summary.md` |
 | `pnpm mocks:init`                              | Regenera `public/mockServiceWorker.js` (após atualizar o MSW)                                    |
 
+### Hooks de git
+
+O `pnpm install` ativa os hooks do [Husky](https://typicode.github.io/husky/) (script `prepare`), sem passo extra:
+
+- **pre-commit**: `lint-staged` roda Prettier (`--check`) e ESLint nos arquivos staged.
+- **commit-msg**: `scripts/check-commit-msg.mjs` exige [Conventional Commits](https://www.conventionalcommits.org/pt-br/v1.0.0/) (`feat(checkout): ...`, `fix!: ...`).
+
+Como `git commit --no-verify` pula os hooks locais, o CI roda `pnpm lint`, valida as mensagens de todos os commits do PR e procura segredos com o gitleaks.
+
 Relatórios: `playwright-report/` (HTML, com traces das falhas em `test-results/`) e `reports/lighthouse/` (HTML/JSON por execução + resumo).
 
 ## Variáveis de ambiente
