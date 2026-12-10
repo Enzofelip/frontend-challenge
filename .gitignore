@@ -19,3 +19,6 @@ playwright/.cache
 .vscode/*
 !.vscode/extensions.json
 .idea
+
+# RPI kit (semana 6), não versionar
+rpi-kit.md
