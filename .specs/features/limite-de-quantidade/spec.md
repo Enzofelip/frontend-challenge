@@ -1,5 +1,7 @@
 # Limite de quantidade no detalhe do NFT Specification
 
+**Approved**: 2026-12-10 - user: "finaliza isso pra mim"
+
 ## Problem Statement
 
 No detalhe do NFT (contexto Catálogo, `src/modules/catalog/`), o colecionador escolhe uma Edição e a quantidade que quer comprar. Hoje o detalhe só lista as Edições com a disponibilidade (`available`/`supply`) e marca "Sold out" quando é 0; o controle de quantidade ainda não existe. A regra: o colecionador não consegue escolher mais unidades de uma Edição do que a disponibilidade dela.
@@ -35,21 +37,21 @@ None - a feature só usa a disponibilidade que o detalhe já recebe da API simul
 
 ## Assumptions & Open Questions
 
-Cada ambiguidade está resolvida ou registrada aqui. Todas as linhas abaixo são perguntas ainda não respondidas (`n`), cada uma com a minha recomendação como padrão.
+Cada ambiguidade está resolvida ou registrada aqui. O usuário delegou as decisões Q1 a Q5 (ver Answers); cada linha abaixo guarda o padrão escolhido.
 
 | Assumption / decision | Chosen default | Rationale | Confirmed? |
 | --------------------- | -------------- | --------- | ---------- |
-| Q1 Quantidade pedida acima do limite quando a quantidade atual é menor que o limite (ex.: atual 1, tenta 4, disponibilidade 3) | A quantidade passa a ser o limite (3) | O cenário só cobre atual = limite; ajustar ao limite é a leitura mais simples de "limite de quantidade" | n |
-| Q2 Como o limite é informado ao colecionador | Mensagem de texto visível e associada ao controle de quantidade, contendo o número do limite (3) | CHALLENGE §8 exige feedback acessível; o texto exato não está no enunciado | n |
-| Q3 Quantidade mínima | 1; 0 e negativos nunca são aceitos | CHALLENGE §3: "Quantidades são inteiras"; o mínimo não está escrito | n |
-| Q4 Disponibilidade muda em tempo real (`nft.updated`) com o detalhe aberto | Fora de escopo desta feature | CHALLENGE §7 trata o evento em outra parte; evita misturar contextos | n |
-| Q5 Troca de Edição com a quantidade já escolhida acima do limite da nova Edição | A quantidade passa a ser o limite da nova Edição | Mantém a regra do limite sem criar novo cenário | n |
+| Q1 Quantidade pedida acima do limite quando a quantidade atual é menor que o limite (ex.: atual 1, tenta 4, disponibilidade 3) | A quantidade passa a ser o limite (3) | O cenário só cobre atual = limite; ajustar ao limite é a leitura mais simples de "limite de quantidade" | y - delegated |
+| Q2 Como o limite é informado ao colecionador | Mensagem de texto visível e associada ao controle de quantidade, contendo o número do limite (3) | CHALLENGE §8 exige feedback acessível; o texto exato não está no enunciado | y - delegated |
+| Q3 Quantidade mínima | 1; 0 e negativos nunca são aceitos | CHALLENGE §3: "Quantidades são inteiras"; o mínimo não está escrito | y - delegated |
+| Q4 Disponibilidade muda em tempo real (`nft.updated`) com o detalhe aberto | Fora de escopo desta feature | CHALLENGE §7 trata o evento em outra parte; evita misturar contextos | y - delegated |
+| Q5 Troca de Edição com a quantidade já escolhida acima do limite da nova Edição | A quantidade passa a ser o limite da nova Edição | Mantém a regra do limite sem criar novo cenário | y - delegated |
 
-**Open questions:** Q1, Q2, Q3, Q4, Q5 - aguardando resposta do usuário; a regra principal dos 3 cenários não depende delas.
+**Open questions:** none - all resolved or logged above.
 
 ## Answers
 
-- none - no question was asked
+- Q1-Q5 (padrões propostos): "finaliza isso pra mim" - delegated, defaults in Assumptions (Q1, Q2, Q3, Q5), Out of Scope (Q4), criteria QTD-02, QTD-03, QTD-04
 
 ## User Stories
 
